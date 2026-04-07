@@ -1,0 +1,3402 @@
+{
+  "dataset": {
+    "path": "C:\\Users\\analo\\Documents\\Playground\\microalpha\\research\\artifacts\\training_data_live.csv",
+    "rows": 3413
+  },
+  "config": {
+    "seed": 42,
+    "train_size": 300,
+    "test_size": 100,
+    "step_size": 50,
+    "validation_ratio": 0.2,
+    "min_trades_per_fold": 8,
+    "fee_rate": 0.002,
+    "slippage_bps": 5.0,
+    "trade_size": 10.0,
+    "grid": {
+      "min_edge": [
+        0.04,
+        0.05,
+        0.06,
+        0.07
+      ],
+      "min_liq_score": [
+        0.7,
+        0.8
+      ],
+      "max_spread": [
+        0.02,
+        0.03,
+        0.06
+      ]
+    },
+    "objective": "pnl"
+  },
+  "fold_count": 61,
+  "folds": [
+    {
+      "fold": 0,
+      "start_index": 0,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-08 03:55:03.794000+00:00",
+        "end": "2026-03-09 05:34:57.776000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-09 05:39:19.415000+00:00",
+        "end": "2026-03-09 14:05:05.313000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 27,
+        "long_trades": 13,
+        "short_trades": 14,
+        "wins": 3,
+        "win_rate": 0.1111111111111111,
+        "total_pnl": 0.2265895449999985,
+        "avg_pnl_per_trade": 0.008392205370370316,
+        "avg_abs_edge": 0.09165480059328503,
+        "notional_traded": 149.34397749999994,
+        "skipped": {
+          "low_edge": 20,
+          "low_liquidity": 12,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 54,
+        "long_trades": 29,
+        "short_trades": 25,
+        "wins": 5,
+        "win_rate": 0.09259259259259259,
+        "total_pnl": -4.016920459999997,
+        "avg_pnl_per_trade": -0.07438741592592588,
+        "avg_abs_edge": 0.1034550101174591,
+        "notional_traded": 286.80023000000006,
+        "skipped": {
+          "low_edge": 30,
+          "low_liquidity": 15,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "start_index": 50,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-08 08:19:12.700000+00:00",
+        "end": "2026-03-09 09:46:04.667000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-09 09:47:23.729000+00:00",
+        "end": "2026-03-09 18:18:38.959000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 31,
+        "long_trades": 14,
+        "short_trades": 17,
+        "wins": 4,
+        "win_rate": 0.12903225806451613,
+        "total_pnl": 8.679748304999999,
+        "avg_pnl_per_trade": 0.27999188080645154,
+        "avg_abs_edge": 0.08803489977819895,
+        "notional_traded": 176.0495975,
+        "skipped": {
+          "low_edge": 18,
+          "low_liquidity": 9,
+          "wide_spread": 2
+        }
+      },
+      "test_metrics": {
+        "trades": 64,
+        "long_trades": 35,
+        "short_trades": 29,
+        "wins": 13,
+        "win_rate": 0.203125,
+        "total_pnl": 34.327471034999995,
+        "avg_pnl_per_trade": 0.5363667349218749,
+        "avg_abs_edge": 0.08555955067696545,
+        "notional_traded": 341.08073250000007,
+        "skipped": {
+          "low_edge": 17,
+          "low_liquidity": 18,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "start_index": 100,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-08 12:27:29.019000+00:00",
+        "end": "2026-03-09 14:05:05.313000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-09 14:09:42.343000+00:00",
+        "end": "2026-03-09 22:29:18.588000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 36,
+        "long_trades": 19,
+        "short_trades": 17,
+        "wins": 6,
+        "win_rate": 0.16666666666666666,
+        "total_pnl": 9.862219784999999,
+        "avg_pnl_per_trade": 0.2739505495833333,
+        "avg_abs_edge": 0.07286081001777117,
+        "notional_traded": 207.1188575,
+        "skipped": {
+          "low_edge": 14,
+          "low_liquidity": 10,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 50,
+        "long_trades": 28,
+        "short_trades": 22,
+        "wins": 7,
+        "win_rate": 0.14,
+        "total_pnl": 2.7603310499999942,
+        "avg_pnl_per_trade": 0.055206620999999886,
+        "avg_abs_edge": 0.07592047371222904,
+        "notional_traded": 255.921975,
+        "skipped": {
+          "low_edge": 33,
+          "low_liquidity": 16,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "start_index": 150,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-08 16:48:46.636000+00:00",
+        "end": "2026-03-09 18:18:38.959000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-09 18:26:19.855000+00:00",
+        "end": "2026-03-10 02:42:31.411000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.06
+      },
+      "validation_metrics": {
+        "trades": 27,
+        "long_trades": 7,
+        "short_trades": 20,
+        "wins": 7,
+        "win_rate": 0.25925925925925924,
+        "total_pnl": 26.584706185,
+        "avg_pnl_per_trade": 0.9846187475925926,
+        "avg_abs_edge": 0.06395504124108943,
+        "notional_traded": 198.00065750000002,
+        "skipped": {
+          "low_edge": 25,
+          "low_liquidity": 8,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 22,
+        "long_trades": 5,
+        "short_trades": 17,
+        "wins": 8,
+        "win_rate": 0.36363636363636365,
+        "total_pnl": 18.9400105,
+        "avg_pnl_per_trade": 0.8609095681818182,
+        "avg_abs_edge": 0.0636104322255264,
+        "notional_traded": 143.84475,
+        "skipped": {
+          "low_edge": 61,
+          "low_liquidity": 17,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "start_index": 200,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-08 21:09:32.559000+00:00",
+        "end": "2026-03-09 22:29:18.588000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-09 22:34:10.608000+00:00",
+        "end": "2026-03-10 06:59:17.554000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 19,
+        "long_trades": 6,
+        "short_trades": 13,
+        "wins": 6,
+        "win_rate": 0.3157894736842105,
+        "total_pnl": 19.563715950000002,
+        "avg_pnl_per_trade": 1.029669260526316,
+        "avg_abs_edge": 0.06509924567860433,
+        "notional_traded": 134.45452500000002,
+        "skipped": {
+          "low_edge": 35,
+          "low_liquidity": 6,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 27,
+        "long_trades": 8,
+        "short_trades": 19,
+        "wins": 5,
+        "win_rate": 0.18518518518518517,
+        "total_pnl": 13.341330249999999,
+        "avg_pnl_per_trade": 0.49412334259259255,
+        "avg_abs_edge": 0.06980997781282469,
+        "notional_traded": 183.32237499999997,
+        "skipped": {
+          "low_edge": 52,
+          "low_liquidity": 20,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "start_index": 250,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-09 01:22:20.854000+00:00",
+        "end": "2026-03-10 02:42:31.411000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-10 02:49:10.155000+00:00",
+        "end": "2026-03-10 11:07:39.169000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 15,
+        "long_trades": 1,
+        "short_trades": 14,
+        "wins": 7,
+        "win_rate": 0.4666666666666667,
+        "total_pnl": 14.4614855,
+        "avg_pnl_per_trade": 0.9640990333333334,
+        "avg_abs_edge": 0.08525282859056467,
+        "notional_traded": 95.25725,
+        "skipped": {
+          "low_edge": 33,
+          "low_liquidity": 12,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 19,
+        "long_trades": 3,
+        "short_trades": 16,
+        "wins": 5,
+        "win_rate": 0.2631578947368421,
+        "total_pnl": 8.4000197,
+        "avg_pnl_per_trade": 0.4421063,
+        "avg_abs_edge": 0.09762538382983911,
+        "notional_traded": 119.84015,
+        "skipped": {
+          "low_edge": 62,
+          "low_liquidity": 18,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 6,
+      "start_index": 300,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-09 05:39:19.415000+00:00",
+        "end": "2026-03-10 06:59:17.554000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-10 07:03:07.722000+00:00",
+        "end": "2026-03-10 15:22:22.249000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 18,
+        "long_trades": 2,
+        "short_trades": 16,
+        "wins": 3,
+        "win_rate": 0.16666666666666666,
+        "total_pnl": 4.460685900000001,
+        "avg_pnl_per_trade": 0.2478158833333334,
+        "avg_abs_edge": 0.1108704690601049,
+        "notional_traded": 135.53205000000003,
+        "skipped": {
+          "low_edge": 31,
+          "low_liquidity": 10,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 32,
+        "long_trades": 4,
+        "short_trades": 28,
+        "wins": 3,
+        "win_rate": 0.09375,
+        "total_pnl": -20.67919335000001,
+        "avg_pnl_per_trade": -0.6462247921875003,
+        "avg_abs_edge": 0.1280044836961324,
+        "notional_traded": 231.38417499999997,
+        "skipped": {
+          "low_edge": 42,
+          "low_liquidity": 23,
+          "wide_spread": 3
+        }
+      }
+    },
+    {
+      "fold": 7,
+      "start_index": 350,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-09 09:47:23.729000+00:00",
+        "end": "2026-03-10 11:07:39.169000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-10 11:14:33.073000+00:00",
+        "end": "2026-03-10 19:29:17.908000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 18,
+        "long_trades": 1,
+        "short_trades": 17,
+        "wins": 6,
+        "win_rate": 0.3333333333333333,
+        "total_pnl": 3.015464199999999,
+        "avg_pnl_per_trade": 0.16752578888888883,
+        "avg_abs_edge": 0.0741641614823741,
+        "notional_traded": 113.64289999999998,
+        "skipped": {
+          "low_edge": 30,
+          "low_liquidity": 12,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 33,
+        "long_trades": 6,
+        "short_trades": 27,
+        "wins": 6,
+        "win_rate": 0.18181818181818182,
+        "total_pnl": 20.197107649999992,
+        "avg_pnl_per_trade": 0.612033565151515,
+        "avg_abs_edge": 0.10131814472445277,
+        "notional_traded": 240.88367499999995,
+        "skipped": {
+          "low_edge": 39,
+          "low_liquidity": 24,
+          "wide_spread": 4
+        }
+      }
+    },
+    {
+      "fold": 8,
+      "start_index": 400,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-09 14:09:42.343000+00:00",
+        "end": "2026-03-10 15:22:22.249000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-10 15:23:54.605000+00:00",
+        "end": "2026-03-11 04:04:09.274000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 24,
+        "long_trades": 7,
+        "short_trades": 17,
+        "wins": 2,
+        "win_rate": 0.08333333333333333,
+        "total_pnl": 1.9588786499999964,
+        "avg_pnl_per_trade": 0.08161994374999985,
+        "avg_abs_edge": 0.12989312272685158,
+        "notional_traded": 176.32317499999996,
+        "skipped": {
+          "low_edge": 21,
+          "low_liquidity": 13,
+          "wide_spread": 2
+        }
+      },
+      "test_metrics": {
+        "trades": 17,
+        "long_trades": 3,
+        "short_trades": 14,
+        "wins": 4,
+        "win_rate": 0.23529411764705882,
+        "total_pnl": 19.768596049999996,
+        "avg_pnl_per_trade": 1.1628585911764704,
+        "avg_abs_edge": 0.10618953019685537,
+        "notional_traded": 132.43947500000002,
+        "skipped": {
+          "low_edge": 46,
+          "low_liquidity": 35,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 9,
+      "start_index": 450,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-09 18:26:19.855000+00:00",
+        "end": "2026-03-10 19:29:17.908000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-10 19:34:09.350000+00:00",
+        "end": "2026-03-11 14:37:48.829000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 22,
+        "long_trades": 8,
+        "short_trades": 14,
+        "wins": 4,
+        "win_rate": 0.18181818181818182,
+        "total_pnl": 11.04748765,
+        "avg_pnl_per_trade": 0.5021585295454546,
+        "avg_abs_edge": 0.09077662614342968,
+        "notional_traded": 140.94367499999998,
+        "skipped": {
+          "low_edge": 28,
+          "low_liquidity": 9,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 34,
+        "long_trades": 24,
+        "short_trades": 10,
+        "wins": 6,
+        "win_rate": 0.17647058823529413,
+        "total_pnl": -42.28462484999999,
+        "avg_pnl_per_trade": -1.2436654367647058,
+        "avg_abs_edge": 0.14100520807446032,
+        "notional_traded": 193.99992500000008,
+        "skipped": {
+          "low_edge": 47,
+          "low_liquidity": 18,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 10,
+      "start_index": 500,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-09 22:34:10.608000+00:00",
+        "end": "2026-03-11 04:04:09.274000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-11 04:10:02.829000+00:00",
+        "end": "2026-03-11 18:47:20.201000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 8,
+        "long_trades": 3,
+        "short_trades": 5,
+        "wins": 1,
+        "win_rate": 0.125,
+        "total_pnl": -0.2432597000000003,
+        "avg_pnl_per_trade": -0.030407462500000038,
+        "avg_abs_edge": 0.10206195354081282,
+        "notional_traded": 57.27985,
+        "skipped": {
+          "low_edge": 30,
+          "low_liquidity": 21,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 36,
+        "long_trades": 13,
+        "short_trades": 23,
+        "wins": 13,
+        "win_rate": 0.3611111111111111,
+        "total_pnl": 42.26884510000001,
+        "avg_pnl_per_trade": 1.1741345861111112,
+        "avg_abs_edge": 0.17558237841753227,
+        "notional_traded": 212.32745,
+        "skipped": {
+          "low_edge": 44,
+          "low_liquidity": 19,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 11,
+      "start_index": 550,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-10 02:49:10.155000+00:00",
+        "end": "2026-03-11 14:37:48.829000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-11 14:41:07.900000+00:00",
+        "end": "2026-03-11 22:58:07.553000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 25,
+        "long_trades": 6,
+        "short_trades": 19,
+        "wins": 10,
+        "win_rate": 0.4,
+        "total_pnl": 37.89705475000001,
+        "avg_pnl_per_trade": 1.5158821900000004,
+        "avg_abs_edge": 0.2115558976067695,
+        "notional_traded": 161.035125,
+        "skipped": {
+          "low_edge": 16,
+          "low_liquidity": 19,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 37,
+        "long_trades": 25,
+        "short_trades": 12,
+        "wins": 5,
+        "win_rate": 0.13513513513513514,
+        "total_pnl": -32.5457597,
+        "avg_pnl_per_trade": -0.8796151270270269,
+        "avg_abs_edge": 0.11569190238052243,
+        "notional_traded": 178.47984999999994,
+        "skipped": {
+          "low_edge": 37,
+          "low_liquidity": 24,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 12,
+      "start_index": 600,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-10 07:03:07.722000+00:00",
+        "end": "2026-03-11 18:47:20.201000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-11 18:52:11.088000+00:00",
+        "end": "2026-03-12 15:26:10.147000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 22,
+        "long_trades": 11,
+        "short_trades": 11,
+        "wins": 7,
+        "win_rate": 0.3181818181818182,
+        "total_pnl": 15.499607199999998,
+        "avg_pnl_per_trade": 0.7045275999999999,
+        "avg_abs_edge": 0.1728100156229986,
+        "notional_traded": 120.1714,
+        "skipped": {
+          "low_edge": 32,
+          "low_liquidity": 6,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 41,
+        "long_trades": 18,
+        "short_trades": 23,
+        "wins": 18,
+        "win_rate": 0.43902439024390244,
+        "total_pnl": 25.761553850000016,
+        "avg_pnl_per_trade": 0.6283305817073175,
+        "avg_abs_edge": 0.2834125063189252,
+        "notional_traded": 175.36057499999995,
+        "skipped": {
+          "low_edge": 38,
+          "low_liquidity": 21,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 13,
+      "start_index": 650,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-10 11:14:33.073000+00:00",
+        "end": "2026-03-11 22:58:07.553000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-11 23:02:28.797000+00:00",
+        "end": "2026-03-12 19:52:30.952000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 15,
+        "long_trades": 12,
+        "short_trades": 3,
+        "wins": 2,
+        "win_rate": 0.13333333333333333,
+        "total_pnl": -21.735185549999997,
+        "avg_pnl_per_trade": -1.4490123699999997,
+        "avg_abs_edge": 0.10932071398633023,
+        "notional_traded": 54.205275,
+        "skipped": {
+          "low_edge": 30,
+          "low_liquidity": 14,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 40,
+        "long_trades": 11,
+        "short_trades": 29,
+        "wins": 15,
+        "win_rate": 0.375,
+        "total_pnl": 30.884748650000027,
+        "avg_pnl_per_trade": 0.7721187162500007,
+        "avg_abs_edge": 0.2987594068743059,
+        "notional_traded": 205.91317499999997,
+        "skipped": {
+          "low_edge": 37,
+          "low_liquidity": 22,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 14,
+      "start_index": 700,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-10 15:23:54.605000+00:00",
+        "end": "2026-03-12 15:26:10.147000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-12 15:31:15.522000+00:00",
+        "end": "2026-03-12 23:49:15.079000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 23,
+        "long_trades": 2,
+        "short_trades": 21,
+        "wins": 14,
+        "win_rate": 0.6086956521739131,
+        "total_pnl": 46.286667800000025,
+        "avg_pnl_per_trade": 2.0124638173913056,
+        "avg_abs_edge": 0.4115951496131661,
+        "notional_traded": 125.14109999999995,
+        "skipped": {
+          "low_edge": 30,
+          "low_liquidity": 6,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 34,
+        "long_trades": 10,
+        "short_trades": 24,
+        "wins": 12,
+        "win_rate": 0.35294117647058826,
+        "total_pnl": 15.97831325000001,
+        "avg_pnl_per_trade": 0.46995038970588265,
+        "avg_abs_edge": 0.303086400240197,
+        "notional_traded": 168.53087499999998,
+        "skipped": {
+          "low_edge": 49,
+          "low_liquidity": 16,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 15,
+      "start_index": 750,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-10 19:34:09.350000+00:00",
+        "end": "2026-03-12 19:52:30.952000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-12 19:52:31.167000+00:00",
+        "end": "2026-03-13 04:28:47.250000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 19,
+        "long_trades": 11,
+        "short_trades": 8,
+        "wins": 1,
+        "win_rate": 0.05263157894736842,
+        "total_pnl": 1.196672500000002,
+        "avg_pnl_per_trade": 0.06298276315789485,
+        "avg_abs_edge": 0.08601395232652231,
+        "notional_traded": 81.36375,
+        "skipped": {
+          "low_edge": 25,
+          "low_liquidity": 16,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 46,
+        "long_trades": 11,
+        "short_trades": 35,
+        "wins": 19,
+        "win_rate": 0.41304347826086957,
+        "total_pnl": 33.29198612000001,
+        "avg_pnl_per_trade": 0.7237388286956524,
+        "avg_abs_edge": 0.1845479677187904,
+        "notional_traded": 222.95194000000012,
+        "skipped": {
+          "low_edge": 40,
+          "low_liquidity": 13,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 16,
+      "start_index": 800,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-11 04:10:02.829000+00:00",
+        "end": "2026-03-12 23:49:15.079000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-12 23:52:09.216000+00:00",
+        "end": "2026-03-13 23:06:52.549000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 23,
+        "long_trades": 7,
+        "short_trades": 16,
+        "wins": 14,
+        "win_rate": 0.6086956521739131,
+        "total_pnl": 47.64764415000003,
+        "avg_pnl_per_trade": 2.0716367021739144,
+        "avg_abs_edge": 0.1790820510825841,
+        "notional_traded": 100.86542499999996,
+        "skipped": {
+          "low_edge": 21,
+          "low_liquidity": 14,
+          "wide_spread": 2
+        }
+      },
+      "test_metrics": {
+        "trades": 53,
+        "long_trades": 15,
+        "short_trades": 38,
+        "wins": 14,
+        "win_rate": 0.2641509433962264,
+        "total_pnl": -10.295202029999995,
+        "avg_pnl_per_trade": -0.19424909490566028,
+        "avg_abs_edge": 0.14377482492074423,
+        "notional_traded": 257.83351500000003,
+        "skipped": {
+          "low_edge": 29,
+          "low_liquidity": 18,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 17,
+      "start_index": 850,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-11 14:41:07.900000+00:00",
+        "end": "2026-03-13 04:28:47.250000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-13 04:32:22.138000+00:00",
+        "end": "2026-03-14 14:34:40.932000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 35,
+        "long_trades": 15,
+        "short_trades": 20,
+        "wins": 15,
+        "win_rate": 0.42857142857142855,
+        "total_pnl": 42.72618502000002,
+        "avg_pnl_per_trade": 1.2207481434285719,
+        "avg_abs_edge": 0.12873293758740212,
+        "notional_traded": 169.50249000000002,
+        "skipped": {
+          "low_edge": 18,
+          "low_liquidity": 6,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 44,
+        "long_trades": 9,
+        "short_trades": 35,
+        "wins": 15,
+        "win_rate": 0.3409090909090909,
+        "total_pnl": -27.355999549999957,
+        "avg_pnl_per_trade": -0.621727262499999,
+        "avg_abs_edge": 0.14938905763538865,
+        "notional_traded": 222.11227500000007,
+        "skipped": {
+          "low_edge": 33,
+          "low_liquidity": 21,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 18,
+      "start_index": 900,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-11 18:52:11.088000+00:00",
+        "end": "2026-03-13 23:06:52.549000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-13 23:06:52.782000+00:00",
+        "end": "2026-03-14 18:45:01.875000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 27,
+        "long_trades": 11,
+        "short_trades": 16,
+        "wins": 6,
+        "win_rate": 0.2222222222222222,
+        "total_pnl": -21.218219399999995,
+        "avg_pnl_per_trade": -0.7858599777777776,
+        "avg_abs_edge": 0.11986300866078557,
+        "notional_traded": 127.25969999999994,
+        "skipped": {
+          "low_edge": 21,
+          "low_liquidity": 12,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 34,
+        "long_trades": 9,
+        "short_trades": 25,
+        "wins": 12,
+        "win_rate": 0.35294117647058826,
+        "total_pnl": -6.350523999999993,
+        "avg_pnl_per_trade": -0.18678011764705862,
+        "avg_abs_edge": 0.15124771619158398,
+        "notional_traded": 180.03699999999998,
+        "skipped": {
+          "low_edge": 37,
+          "low_liquidity": 29,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 19,
+      "start_index": 950,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-11 23:02:28.797000+00:00",
+        "end": "2026-03-14 14:34:40.932000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-14 14:39:48.069000+00:00",
+        "end": "2026-03-15 20:47:11.653000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 30,
+        "long_trades": 3,
+        "short_trades": 27,
+        "wins": 15,
+        "win_rate": 0.5,
+        "total_pnl": -1.9794299999999936,
+        "avg_pnl_per_trade": -0.06598099999999979,
+        "avg_abs_edge": 0.16192046888274136,
+        "notional_traded": 151.54,
+        "skipped": {
+          "low_edge": 20,
+          "low_liquidity": 10,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 23,
+        "long_trades": 14,
+        "short_trades": 9,
+        "wins": 1,
+        "win_rate": 0.043478260869565216,
+        "total_pnl": -19.578987899999994,
+        "avg_pnl_per_trade": -0.8512603434782606,
+        "avg_abs_edge": 0.11950379833592312,
+        "notional_traded": 111.66894999999998,
+        "skipped": {
+          "low_edge": 57,
+          "low_liquidity": 20,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 20,
+      "start_index": 1000,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-12 15:31:15.522000+00:00",
+        "end": "2026-03-14 18:45:01.875000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-14 18:47:08.625000+00:00",
+        "end": "2026-03-16 00:57:45.090000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 17,
+        "long_trades": 3,
+        "short_trades": 14,
+        "wins": 5,
+        "win_rate": 0.29411764705882354,
+        "total_pnl": -1.649710499999999,
+        "avg_pnl_per_trade": -0.097041794117647,
+        "avg_abs_edge": 0.10972494321272461,
+        "notional_traded": 99.75525,
+        "skipped": {
+          "low_edge": 30,
+          "low_liquidity": 11,
+          "wide_spread": 2
+        }
+      },
+      "test_metrics": {
+        "trades": 18,
+        "long_trades": 5,
+        "short_trades": 13,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -15.157486315000002,
+        "avg_pnl_per_trade": -0.8420825730555557,
+        "avg_abs_edge": 0.13474376886754547,
+        "notional_traded": 134.9219075,
+        "skipped": {
+          "low_edge": 47,
+          "low_liquidity": 33,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 21,
+      "start_index": 1050,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-12 19:52:31.167000+00:00",
+        "end": "2026-03-15 20:47:11.653000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-15 20:52:29.069000+00:00",
+        "end": "2026-03-16 05:06:30.761000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 10,
+        "long_trades": 4,
+        "short_trades": 6,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -6.84822105,
+        "avg_pnl_per_trade": -0.6848221050000001,
+        "avg_abs_edge": 0.11606558453118816,
+        "notional_traded": 59.273025000000004,
+        "skipped": {
+          "low_edge": 34,
+          "low_liquidity": 16,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 24,
+        "long_trades": 8,
+        "short_trades": 16,
+        "wins": 2,
+        "win_rate": 0.08333333333333333,
+        "total_pnl": 7.968522034999999,
+        "avg_pnl_per_trade": 0.3320217514583333,
+        "avg_abs_edge": 0.12726731336919891,
+        "notional_traded": 164.5052325,
+        "skipped": {
+          "low_edge": 46,
+          "low_liquidity": 28,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 22,
+      "start_index": 1100,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-12 23:52:09.216000+00:00",
+        "end": "2026-03-16 00:57:45.090000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-16 01:02:48.056000+00:00",
+        "end": "2026-03-16 09:19:14.309000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 8,
+        "long_trades": 2,
+        "short_trades": 6,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -1.8477913000000012,
+        "avg_pnl_per_trade": -0.23097391250000016,
+        "avg_abs_edge": 0.10716818209479731,
+        "notional_traded": 59.07065,
+        "skipped": {
+          "low_edge": 39,
+          "low_liquidity": 13,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 11,
+        "long_trades": 5,
+        "short_trades": 6,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -4.664171505,
+        "avg_pnl_per_trade": -0.4240155913636363,
+        "avg_abs_edge": 0.10850996171028897,
+        "notional_traded": 61.6620025,
+        "skipped": {
+          "low_edge": 72,
+          "low_liquidity": 17,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 23,
+      "start_index": 1150,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-13 04:32:22.138000+00:00",
+        "end": "2026-03-16 05:06:30.761000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-16 05:14:44.149000+00:00",
+        "end": "2026-03-16 13:28:13.843000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 8,
+        "long_trades": 6,
+        "short_trades": 2,
+        "wins": 1,
+        "win_rate": 0.125,
+        "total_pnl": 7.245367700000001,
+        "avg_pnl_per_trade": 0.9056709625000001,
+        "avg_abs_edge": 0.0925941132331593,
+        "notional_traded": 21.89115,
+        "skipped": {
+          "low_edge": 47,
+          "low_liquidity": 5,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 5,
+        "long_trades": 2,
+        "short_trades": 3,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -9.291406525,
+        "avg_pnl_per_trade": -1.8582813049999998,
+        "avg_abs_edge": 0.09148703381346408,
+        "notional_traded": 24.5595125,
+        "skipped": {
+          "low_edge": 70,
+          "low_liquidity": 23,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 24,
+      "start_index": 1200,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-13 23:06:52.782000+00:00",
+        "end": "2026-03-16 09:19:14.309000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-16 09:22:40.089000+00:00",
+        "end": "2026-03-16 17:37:04.255000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 11,
+        "long_trades": 3,
+        "short_trades": 8,
+        "wins": 1,
+        "win_rate": 0.09090909090909091,
+        "total_pnl": 5.988999195,
+        "avg_pnl_per_trade": 0.5444544722727273,
+        "avg_abs_edge": 0.06442294154749012,
+        "notional_traded": 80.35165249999999,
+        "skipped": {
+          "low_edge": 35,
+          "low_liquidity": 14,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 16,
+        "long_trades": 2,
+        "short_trades": 14,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -10.556621875000003,
+        "avg_pnl_per_trade": -0.6597888671875002,
+        "avg_abs_edge": 0.06615645857590648,
+        "notional_traded": 130.5046875,
+        "skipped": {
+          "low_edge": 42,
+          "low_liquidity": 37,
+          "wide_spread": 5
+        }
+      }
+    },
+    {
+      "fold": 25,
+      "start_index": 1250,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-14 14:39:48.069000+00:00",
+        "end": "2026-03-16 13:28:13.843000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-16 13:34:35.038000+00:00",
+        "end": "2026-03-16 21:47:14.901000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 10,
+        "long_trades": 1,
+        "short_trades": 9,
+        "wins": 1,
+        "win_rate": 0.1,
+        "total_pnl": -7.7123294750000015,
+        "avg_pnl_per_trade": -0.7712329475000002,
+        "avg_abs_edge": 0.0853263123342333,
+        "notional_traded": 72.8334875,
+        "skipped": {
+          "low_edge": 35,
+          "low_liquidity": 14,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 9,
+        "long_trades": 3,
+        "short_trades": 6,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -2.247841500000001,
+        "avg_pnl_per_trade": -0.24976016666666678,
+        "avg_abs_edge": 0.06939015350183152,
+        "notional_traded": 59.07074999999999,
+        "skipped": {
+          "low_edge": 57,
+          "low_liquidity": 33,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 26,
+      "start_index": 1300,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-14 18:47:08.625000+00:00",
+        "end": "2026-03-16 17:37:04.255000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-16 17:42:06.006000+00:00",
+        "end": "2026-03-17 02:59:25.129000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 9,
+        "long_trades": 2,
+        "short_trades": 7,
+        "wins": 1,
+        "win_rate": 0.1111111111111111,
+        "total_pnl": -1.3491905000000015,
+        "avg_pnl_per_trade": -0.14991005555555573,
+        "avg_abs_edge": 0.07303482377067522,
+        "notional_traded": 59.57025,
+        "skipped": {
+          "low_edge": 32,
+          "low_liquidity": 19,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 17,
+        "long_trades": 7,
+        "short_trades": 10,
+        "wins": 3,
+        "win_rate": 0.17647058823529413,
+        "total_pnl": 7.154650835000002,
+        "avg_pnl_per_trade": 0.4208618138235295,
+        "avg_abs_edge": 0.12128348862669357,
+        "notional_traded": 90.14083249999999,
+        "skipped": {
+          "low_edge": 57,
+          "low_liquidity": 25,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 27,
+      "start_index": 1350,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-15 20:52:29.069000+00:00",
+        "end": "2026-03-16 21:47:14.901000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-16 21:52:33.360000+00:00",
+        "end": "2026-03-17 06:28:38.510000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 10,
+        "long_trades": 4,
+        "short_trades": 6,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -2.8481921000000012,
+        "avg_pnl_per_trade": -0.2848192100000001,
+        "avg_abs_edge": 0.0690651444406599,
+        "notional_traded": 59.271049999999995,
+        "skipped": {
+          "low_edge": 27,
+          "low_liquidity": 21,
+          "wide_spread": 2
+        }
+      },
+      "test_metrics": {
+        "trades": 50,
+        "long_trades": 30,
+        "short_trades": 20,
+        "wins": 11,
+        "win_rate": 0.22,
+        "total_pnl": -14.547758644999998,
+        "avg_pnl_per_trade": -0.29095517289999995,
+        "avg_abs_edge": 0.21633744943592167,
+        "notional_traded": 311.1905725000002,
+        "skipped": {
+          "low_edge": 33,
+          "low_liquidity": 15,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 28,
+      "start_index": 1400,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-16 01:02:48.056000+00:00",
+        "end": "2026-03-17 02:59:25.129000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-17 02:59:25.352000+00:00",
+        "end": "2026-03-17 17:39:07.119000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 18,
+        "long_trades": 10,
+        "short_trades": 8,
+        "wins": 3,
+        "win_rate": 0.16666666666666666,
+        "total_pnl": -3.6434148949999994,
+        "avg_pnl_per_trade": -0.20241193861111106,
+        "avg_abs_edge": 0.19485612745796974,
+        "notional_traded": 109.4061975,
+        "skipped": {
+          "low_edge": 32,
+          "low_liquidity": 10,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 29,
+        "long_trades": 24,
+        "short_trades": 5,
+        "wins": 7,
+        "win_rate": 0.2413793103448276,
+        "total_pnl": -15.02930815,
+        "avg_pnl_per_trade": -0.5182520051724138,
+        "avg_abs_edge": 0.2923933431355645,
+        "notional_traded": 131.916575,
+        "skipped": {
+          "low_edge": 59,
+          "low_liquidity": 10,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 29,
+      "start_index": 1450,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-16 05:14:44.149000+00:00",
+        "end": "2026-03-17 06:28:38.510000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-17 13:33:32.702000+00:00",
+        "end": "2026-03-17 21:46:58.787000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 31,
+        "long_trades": 26,
+        "short_trades": 5,
+        "wins": 9,
+        "win_rate": 0.2903225806451613,
+        "total_pnl": -18.788056799999993,
+        "avg_pnl_per_trade": -0.6060663483870965,
+        "avg_abs_edge": 0.30755145125764954,
+        "notional_traded": 155.42839999999998,
+        "skipped": {
+          "low_edge": 22,
+          "low_liquidity": 7,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 20,
+        "long_trades": 11,
+        "short_trades": 9,
+        "wins": 3,
+        "win_rate": 0.15,
+        "total_pnl": 10.811992119999998,
+        "avg_pnl_per_trade": 0.5405996059999999,
+        "avg_abs_edge": 0.1044886885373248,
+        "notional_traded": 99.22394,
+        "skipped": {
+          "low_edge": 61,
+          "low_liquidity": 13,
+          "wide_spread": 6
+        }
+      }
+    },
+    {
+      "fold": 30,
+      "start_index": 1500,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-16 09:22:40.089000+00:00",
+        "end": "2026-03-17 17:39:07.119000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-17 17:42:32.901000+00:00",
+        "end": "2026-03-18 06:17:37.788000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 18,
+        "long_trades": 12,
+        "short_trades": 6,
+        "wins": 2,
+        "win_rate": 0.1111111111111111,
+        "total_pnl": 3.8172450000000016,
+        "avg_pnl_per_trade": 0.21206916666666675,
+        "avg_abs_edge": 0.08431722900662968,
+        "notional_traded": 73.1775,
+        "skipped": {
+          "low_edge": 29,
+          "low_liquidity": 10,
+          "wide_spread": 3
+        }
+      },
+      "test_metrics": {
+        "trades": 30,
+        "long_trades": 18,
+        "short_trades": 12,
+        "wins": 9,
+        "win_rate": 0.3,
+        "total_pnl": 8.680360620000002,
+        "avg_pnl_per_trade": 0.28934535400000005,
+        "avg_abs_edge": 0.12063655227178319,
+        "notional_traded": 103.93968999999998,
+        "skipped": {
+          "low_edge": 36,
+          "low_liquidity": 28,
+          "wide_spread": 6
+        }
+      }
+    },
+    {
+      "fold": 31,
+      "start_index": 1550,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-16 13:34:35.038000+00:00",
+        "end": "2026-03-17 21:46:58.787000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-17 21:53:20.743000+00:00",
+        "end": "2026-03-18 15:23:13.964000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 10,
+        "long_trades": 3,
+        "short_trades": 7,
+        "wins": 1,
+        "win_rate": 0.1,
+        "total_pnl": 4.392560069999999,
+        "avg_pnl_per_trade": 0.4392560069999999,
+        "avg_abs_edge": 0.08025863610695806,
+        "notional_traded": 66.927465,
+        "skipped": {
+          "low_edge": 25,
+          "low_liquidity": 19,
+          "wide_spread": 6
+        }
+      },
+      "test_metrics": {
+        "trades": 39,
+        "long_trades": 18,
+        "short_trades": 21,
+        "wins": 13,
+        "win_rate": 0.3333333333333333,
+        "total_pnl": -6.717194099999993,
+        "avg_pnl_per_trade": -0.172235746153846,
+        "avg_abs_edge": 0.12147649399921989,
+        "notional_traded": 162.87205000000003,
+        "skipped": {
+          "low_edge": 36,
+          "low_liquidity": 23,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 32,
+      "start_index": 1600,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-16 17:42:06.006000+00:00",
+        "end": "2026-03-18 06:17:37.788000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-18 06:24:14.880000+00:00",
+        "end": "2026-03-18 19:35:22.833000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 14,
+        "long_trades": 5,
+        "short_trades": 9,
+        "wins": 6,
+        "win_rate": 0.42857142857142855,
+        "total_pnl": 8.244434100000003,
+        "avg_pnl_per_trade": 0.5888881500000002,
+        "avg_abs_edge": 0.1267687484599134,
+        "notional_traded": 61.182950000000005,
+        "skipped": {
+          "low_edge": 33,
+          "low_liquidity": 13,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 28,
+        "long_trades": 10,
+        "short_trades": 18,
+        "wins": 11,
+        "win_rate": 0.39285714285714285,
+        "total_pnl": 8.581605350000004,
+        "avg_pnl_per_trade": 0.306485905357143,
+        "avg_abs_edge": 0.11032850843974888,
+        "notional_traded": 127.25982499999996,
+        "skipped": {
+          "low_edge": 51,
+          "low_liquidity": 21,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 33,
+      "start_index": 1650,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-16 21:52:33.360000+00:00",
+        "end": "2026-03-18 15:23:13.964000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-18 15:28:47.511000+00:00",
+        "end": "2026-03-18 23:42:02.330000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.06
+      },
+      "validation_metrics": {
+        "trades": 16,
+        "long_trades": 2,
+        "short_trades": 14,
+        "wins": 7,
+        "win_rate": 0.4375,
+        "total_pnl": 7.6031289000000015,
+        "avg_pnl_per_trade": 0.4751955562500001,
+        "avg_abs_edge": 0.08882651055713228,
+        "notional_traded": 78.56055,
+        "skipped": {
+          "low_edge": 40,
+          "low_liquidity": 4,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 25,
+        "long_trades": 3,
+        "short_trades": 22,
+        "wins": 4,
+        "win_rate": 0.16,
+        "total_pnl": 3.335185099999998,
+        "avg_pnl_per_trade": 0.13340740399999992,
+        "avg_abs_edge": 0.07993333926186316,
+        "notional_traded": 185.70745,
+        "skipped": {
+          "low_edge": 68,
+          "low_liquidity": 7,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 34,
+      "start_index": 1700,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-17 02:59:25.352000+00:00",
+        "end": "2026-03-18 19:35:22.833000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-18 19:38:01.096000+00:00",
+        "end": "2026-03-19 05:29:03.563000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.06
+      },
+      "validation_metrics": {
+        "trades": 19,
+        "long_trades": 0,
+        "short_trades": 19,
+        "wins": 5,
+        "win_rate": 0.2631578947368421,
+        "total_pnl": 1.9437186500000005,
+        "avg_pnl_per_trade": 0.1023009815789474,
+        "avg_abs_edge": 0.08506800169269298,
+        "notional_traded": 142.22817499999996,
+        "skipped": {
+          "low_edge": 40,
+          "low_liquidity": 1,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 20,
+        "long_trades": 2,
+        "short_trades": 18,
+        "wins": 3,
+        "win_rate": 0.15,
+        "total_pnl": -5.165278750000005,
+        "avg_pnl_per_trade": -0.25826393750000026,
+        "avg_abs_edge": 0.09344868900744943,
+        "notional_traded": 145.926875,
+        "skipped": {
+          "low_edge": 77,
+          "low_liquidity": 3,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 35,
+      "start_index": 1750,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-17 13:33:32.702000+00:00",
+        "end": "2026-03-18 23:42:02.330000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-18 23:49:44.216000+00:00",
+        "end": "2026-03-19 14:17:52.794000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 12,
+        "long_trades": 1,
+        "short_trades": 11,
+        "wins": 1,
+        "win_rate": 0.08333333333333333,
+        "total_pnl": 5.833581749999998,
+        "avg_pnl_per_trade": 0.4861318124999998,
+        "avg_abs_edge": 0.09447536776596749,
+        "notional_traded": 106.446625,
+        "skipped": {
+          "low_edge": 40,
+          "low_liquidity": 8,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 16,
+        "long_trades": 2,
+        "short_trades": 14,
+        "wins": 2,
+        "win_rate": 0.125,
+        "total_pnl": -5.090233900000002,
+        "avg_pnl_per_trade": -0.31813961875000013,
+        "avg_abs_edge": 0.09051339808718976,
+        "notional_traded": 115.94194999999999,
+        "skipped": {
+          "low_edge": 78,
+          "low_liquidity": 6,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 36,
+      "start_index": 1800,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-17 17:42:32.901000+00:00",
+        "end": "2026-03-19 05:29:03.563000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-19 05:31:58.252000+00:00",
+        "end": "2026-03-19 18:07:52.406000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 15,
+        "long_trades": 2,
+        "short_trades": 13,
+        "wins": 4,
+        "win_rate": 0.26666666666666666,
+        "total_pnl": 5.358771450000001,
+        "avg_pnl_per_trade": 0.35725143000000004,
+        "avg_abs_edge": 0.08439917600846843,
+        "notional_traded": 96.35177499999999,
+        "skipped": {
+          "low_edge": 34,
+          "low_liquidity": 11,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 31,
+        "long_trades": 3,
+        "short_trades": 28,
+        "wins": 4,
+        "win_rate": 0.12903225806451613,
+        "total_pnl": -0.10468285000000693,
+        "avg_pnl_per_trade": -0.003376866129032482,
+        "avg_abs_edge": 0.09333980240700099,
+        "notional_traded": 241.578925,
+        "skipped": {
+          "low_edge": 54,
+          "low_liquidity": 14,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 37,
+      "start_index": 1850,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-17 21:53:20.743000+00:00",
+        "end": "2026-03-19 14:17:52.794000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-19 14:17:53.018000+00:00",
+        "end": "2026-03-19 22:26:53.959000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 20,
+        "long_trades": 1,
+        "short_trades": 19,
+        "wins": 6,
+        "win_rate": 0.3,
+        "total_pnl": 3.6635602500000015,
+        "avg_pnl_per_trade": 0.18317801250000007,
+        "avg_abs_edge": 0.10974430364810292,
+        "notional_traded": 134.33237499999998,
+        "skipped": {
+          "low_edge": 20,
+          "low_liquidity": 20,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 44,
+        "long_trades": 2,
+        "short_trades": 42,
+        "wins": 8,
+        "win_rate": 0.18181818181818182,
+        "total_pnl": 1.5410975949999952,
+        "avg_pnl_per_trade": 0.03502494534090898,
+        "avg_abs_edge": 0.11314078841840237,
+        "notional_traded": 343.0274525,
+        "skipped": {
+          "low_edge": 36,
+          "low_liquidity": 18,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 38,
+      "start_index": 1900,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-18 06:24:14.880000+00:00",
+        "end": "2026-03-19 18:07:52.406000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-19 18:14:45.990000+00:00",
+        "end": "2026-03-20 16:19:51.413000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 21,
+        "long_trades": 1,
+        "short_trades": 20,
+        "wins": 4,
+        "win_rate": 0.19047619047619047,
+        "total_pnl": 12.067348749999997,
+        "avg_pnl_per_trade": 0.5746356547619046,
+        "avg_abs_edge": 0.1097290480437528,
+        "notional_traded": 172.813125,
+        "skipped": {
+          "low_edge": 32,
+          "low_liquidity": 6,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 29,
+        "long_trades": 3,
+        "short_trades": 26,
+        "wins": 5,
+        "win_rate": 0.1724137931034483,
+        "total_pnl": 5.928820694999996,
+        "avg_pnl_per_trade": 0.20444209293103435,
+        "avg_abs_edge": 0.11267252798241847,
+        "notional_traded": 228.1909025,
+        "skipped": {
+          "low_edge": 53,
+          "low_liquidity": 18,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 39,
+      "start_index": 1950,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-18 15:28:47.511000+00:00",
+        "end": "2026-03-19 22:26:53.959000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-19 22:34:34.121000+00:00",
+        "end": "2026-03-20 20:51:09.514000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 25,
+        "long_trades": 3,
+        "short_trades": 22,
+        "wins": 2,
+        "win_rate": 0.08,
+        "total_pnl": -4.097874655000003,
+        "avg_pnl_per_trade": -0.1639149862000001,
+        "avg_abs_edge": 0.11014854748264308,
+        "notional_traded": 198.9010775,
+        "skipped": {
+          "low_edge": 26,
+          "low_liquidity": 9,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 19,
+        "long_trades": 5,
+        "short_trades": 14,
+        "wins": 5,
+        "win_rate": 0.2631578947368421,
+        "total_pnl": 9.980576449999996,
+        "avg_pnl_per_trade": 0.5252934973684208,
+        "avg_abs_edge": 0.0979462848380155,
+        "notional_traded": 127.64927499999999,
+        "skipped": {
+          "low_edge": 58,
+          "low_liquidity": 23,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 40,
+      "start_index": 2000,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-18 19:38:01.096000+00:00",
+        "end": "2026-03-20 16:19:51.413000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-20 16:24:04.772000+00:00",
+        "end": "2026-03-21 01:02:50.583000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 30,
+        "long_trades": 19,
+        "short_trades": 11,
+        "wins": 13,
+        "win_rate": 0.43333333333333335,
+        "total_pnl": 12.382619550000003,
+        "avg_pnl_per_trade": 0.4127539850000001,
+        "avg_abs_edge": 0.07876809560123238,
+        "notional_traded": 167.002725,
+        "skipped": {
+          "low_edge": 14,
+          "low_liquidity": 16,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 34,
+        "long_trades": 8,
+        "short_trades": 26,
+        "wins": 12,
+        "win_rate": 0.35294117647058826,
+        "total_pnl": 11.812104299999998,
+        "avg_pnl_per_trade": 0.3474148323529411,
+        "avg_abs_edge": 0.07972657995746985,
+        "notional_traded": 234.92285,
+        "skipped": {
+          "low_edge": 31,
+          "low_liquidity": 35,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 41,
+      "start_index": 2050,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-18 23:49:44.216000+00:00",
+        "end": "2026-03-20 20:51:09.514000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-20 20:58:34.004000+00:00",
+        "end": "2026-03-21 05:17:00.998000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 14,
+        "long_trades": 4,
+        "short_trades": 10,
+        "wins": 4,
+        "win_rate": 0.2857142857142857,
+        "total_pnl": 14.109650049999999,
+        "avg_pnl_per_trade": 1.0078321464285713,
+        "avg_abs_edge": 0.07212328875156129,
+        "notional_traded": 76.06247499999999,
+        "skipped": {
+          "low_edge": 31,
+          "low_liquidity": 15,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 21,
+        "long_trades": 3,
+        "short_trades": 18,
+        "wins": 4,
+        "win_rate": 0.19047619047619047,
+        "total_pnl": 3.2331948000000015,
+        "avg_pnl_per_trade": 0.1539616571428572,
+        "avg_abs_edge": 0.08043267449775778,
+        "notional_traded": 146.52760000000004,
+        "skipped": {
+          "low_edge": 44,
+          "low_liquidity": 35,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 42,
+      "start_index": 2100,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-19 05:31:58.252000+00:00",
+        "end": "2026-03-21 01:02:50.583000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-21 01:06:48.134000+00:00",
+        "end": "2026-03-21 22:57:52.927000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 9,
+        "long_trades": 0,
+        "short_trades": 9,
+        "wins": 1,
+        "win_rate": 0.1111111111111111,
+        "total_pnl": 2.1938079499999983,
+        "avg_pnl_per_trade": 0.2437564388888887,
+        "avg_abs_edge": 0.09831754444685384,
+        "notional_traded": 82.358525,
+        "skipped": {
+          "low_edge": 50,
+          "low_liquidity": 1,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 12,
+        "long_trades": 3,
+        "short_trades": 9,
+        "wins": 1,
+        "win_rate": 0.08333333333333333,
+        "total_pnl": 6.879187699999995,
+        "avg_pnl_per_trade": 0.5732656416666663,
+        "avg_abs_edge": 0.10039655767097293,
+        "notional_traded": 88.25614999999999,
+        "skipped": {
+          "low_edge": 74,
+          "low_liquidity": 13,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 43,
+      "start_index": 2150,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-19 14:17:53.018000+00:00",
+        "end": "2026-03-21 05:17:00.998000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-21 05:22:37.549000+00:00",
+        "end": "2026-03-22 03:41:43.817000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 12,
+        "long_trades": 7,
+        "short_trades": 5,
+        "wins": 4,
+        "win_rate": 0.3333333333333333,
+        "total_pnl": 9.811545650000005,
+        "avg_pnl_per_trade": 0.8176288041666671,
+        "avg_abs_edge": 0.08401113764126585,
+        "notional_traded": 75.38967500000001,
+        "skipped": {
+          "low_edge": 28,
+          "low_liquidity": 20,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 23,
+        "long_trades": 12,
+        "short_trades": 11,
+        "wins": 2,
+        "win_rate": 0.08695652173913043,
+        "total_pnl": -3.7587471800000043,
+        "avg_pnl_per_trade": -0.1634237904347828,
+        "avg_abs_edge": 0.10819608362937903,
+        "notional_traded": 127.51608999999999,
+        "skipped": {
+          "low_edge": 47,
+          "low_liquidity": 27,
+          "wide_spread": 3
+        }
+      }
+    },
+    {
+      "fold": 44,
+      "start_index": 2200,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-19 18:14:45.990000+00:00",
+        "end": "2026-03-21 22:57:52.927000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-21 22:57:53.154000+00:00",
+        "end": "2026-03-22 07:45:14.584000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 10,
+        "long_trades": 3,
+        "short_trades": 7,
+        "wins": 1,
+        "win_rate": 0.1,
+        "total_pnl": 7.328217999999995,
+        "avg_pnl_per_trade": 0.7328217999999995,
+        "avg_abs_edge": 0.09748715759515283,
+        "notional_traded": 68.666,
+        "skipped": {
+          "low_edge": 40,
+          "low_liquidity": 9,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 12,
+        "long_trades": 5,
+        "short_trades": 7,
+        "wins": 1,
+        "win_rate": 0.08333333333333333,
+        "total_pnl": -6.7261308799999995,
+        "avg_pnl_per_trade": -0.5605109066666666,
+        "avg_abs_edge": 0.11051158267148732,
+        "notional_traded": 74.43294000000002,
+        "skipped": {
+          "low_edge": 74,
+          "low_liquidity": 13,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 45,
+      "start_index": 2250,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-19 22:34:34.121000+00:00",
+        "end": "2026-03-22 03:41:43.817000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-22 03:41:44.037000+00:00",
+        "end": "2026-03-23 13:57:37.566000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 10,
+        "long_trades": 6,
+        "short_trades": 4,
+        "wins": 1,
+        "win_rate": 0.1,
+        "total_pnl": -1.86405618,
+        "avg_pnl_per_trade": -0.186405618,
+        "avg_abs_edge": 0.11416210506296323,
+        "notional_traded": 49.64559,
+        "skipped": {
+          "low_edge": 26,
+          "low_liquidity": 23,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 18,
+        "long_trades": 4,
+        "short_trades": 14,
+        "wins": 3,
+        "win_rate": 0.16666666666666666,
+        "total_pnl": -6.945988194999998,
+        "avg_pnl_per_trade": -0.3858882330555555,
+        "avg_abs_edge": 0.09789705673246664,
+        "notional_traded": 106.26784749999999,
+        "skipped": {
+          "low_edge": 38,
+          "low_liquidity": 43,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 46,
+      "start_index": 2300,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-20 16:24:04.772000+00:00",
+        "end": "2026-03-22 07:45:14.584000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-22 07:45:14.795000+00:00",
+        "end": "2026-03-23 17:52:27.611000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 8,
+        "long_trades": 3,
+        "short_trades": 5,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -16.80924125,
+        "avg_pnl_per_trade": -2.10115515625,
+        "avg_abs_edge": 0.10461497391027301,
+        "notional_traded": 43.683125000000004,
+        "skipped": {
+          "low_edge": 23,
+          "low_liquidity": 29,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 32,
+        "long_trades": 4,
+        "short_trades": 28,
+        "wins": 5,
+        "win_rate": 0.15625,
+        "total_pnl": -4.353564394999996,
+        "avg_pnl_per_trade": -0.13604888734374987,
+        "avg_abs_edge": 0.10996634469050656,
+        "notional_traded": 229.10594749999996,
+        "skipped": {
+          "low_edge": 50,
+          "low_liquidity": 17,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 47,
+      "start_index": 2350,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-20 20:58:34.004000+00:00",
+        "end": "2026-03-23 13:57:37.566000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-23 13:57:37.776000+00:00",
+        "end": "2026-03-23 22:04:48.717000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "validation_metrics": {
+        "trades": 15,
+        "long_trades": 7,
+        "short_trades": 8,
+        "wins": 6,
+        "win_rate": 0.4,
+        "total_pnl": 8.692112355000003,
+        "avg_pnl_per_trade": 0.5794741570000002,
+        "avg_abs_edge": 0.08435244722905402,
+        "notional_traded": 91.10507249999999,
+        "skipped": {
+          "low_edge": 33,
+          "low_liquidity": 12,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 38,
+        "long_trades": 6,
+        "short_trades": 32,
+        "wins": 6,
+        "win_rate": 0.15789473684210525,
+        "total_pnl": -13.398250599999999,
+        "avg_pnl_per_trade": -0.3525855421052631,
+        "avg_abs_edge": 0.10431387296943803,
+        "notional_traded": 278.9753,
+        "skipped": {
+          "low_edge": 42,
+          "low_liquidity": 20,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 48,
+      "start_index": 2400,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-21 01:06:48.134000+00:00",
+        "end": "2026-03-23 17:52:27.611000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-23 17:56:09.832000+00:00",
+        "end": "2026-03-24 04:07:25.260000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 24,
+        "long_trades": 9,
+        "short_trades": 15,
+        "wins": 1,
+        "win_rate": 0.041666666666666664,
+        "total_pnl": -1.3705846500000018,
+        "avg_pnl_per_trade": -0.05710769375000008,
+        "avg_abs_edge": 0.1110179665200014,
+        "notional_traded": 148.129825,
+        "skipped": {
+          "low_edge": 34,
+          "low_liquidity": 2,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 40,
+        "long_trades": 21,
+        "short_trades": 19,
+        "wins": 2,
+        "win_rate": 0.05,
+        "total_pnl": -3.9974811999999966,
+        "avg_pnl_per_trade": -0.09993702999999991,
+        "avg_abs_edge": 0.10988298023410296,
+        "notional_traded": 199.01559999999992,
+        "skipped": {
+          "low_edge": 47,
+          "low_liquidity": 13,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 49,
+      "start_index": 2450,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-21 05:22:37.549000+00:00",
+        "end": "2026-03-23 22:04:48.717000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-23 22:07:58.686000+00:00",
+        "end": "2026-03-24 06:54:09.353000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 9,
+        "long_trades": 1,
+        "short_trades": 8,
+        "wins": 1,
+        "win_rate": 0.1111111111111111,
+        "total_pnl": 2.4956231999999976,
+        "avg_pnl_per_trade": 0.2772914666666664,
+        "avg_abs_edge": 0.09938898895378143,
+        "notional_traded": 81.66340000000001,
+        "skipped": {
+          "low_edge": 48,
+          "low_liquidity": 3,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 34,
+        "long_trades": 15,
+        "short_trades": 19,
+        "wins": 2,
+        "win_rate": 0.058823529411764705,
+        "total_pnl": -0.696428399999999,
+        "avg_pnl_per_trade": -0.020483188235294086,
+        "avg_abs_edge": 0.09767090875271842,
+        "notional_traded": 198.51419999999996,
+        "skipped": {
+          "low_edge": 58,
+          "low_liquidity": 7,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 50,
+      "start_index": 2500,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-21 22:57:53.154000+00:00",
+        "end": "2026-03-24 04:07:25.260000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-24 04:07:25.545000+00:00",
+        "end": "2026-03-24 15:41:09.906000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 26,
+        "long_trades": 12,
+        "short_trades": 14,
+        "wins": 1,
+        "win_rate": 0.038461538461538464,
+        "total_pnl": -2.5609208,
+        "avg_pnl_per_trade": -0.09849695384615384,
+        "avg_abs_edge": 0.10159315021758479,
+        "notional_traded": 144.33539999999996,
+        "skipped": {
+          "low_edge": 27,
+          "low_liquidity": 7,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 19,
+        "long_trades": 5,
+        "short_trades": 14,
+        "wins": 1,
+        "win_rate": 0.05263157894736842,
+        "total_pnl": -4.867848550000002,
+        "avg_pnl_per_trade": -0.256202555263158,
+        "avg_abs_edge": 0.11295455869678298,
+        "notional_traded": 147.036775,
+        "skipped": {
+          "low_edge": 73,
+          "low_liquidity": 7,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 51,
+      "start_index": 2550,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-22 03:41:44.037000+00:00",
+        "end": "2026-03-24 06:54:09.353000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-24 06:59:10.486000+00:00",
+        "end": "2026-03-24 19:57:38.107000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 21,
+        "long_trades": 11,
+        "short_trades": 10,
+        "wins": 7,
+        "win_rate": 0.3333333333333333,
+        "total_pnl": 16.6715481,
+        "avg_pnl_per_trade": 0.7938832428571428,
+        "avg_abs_edge": 0.08772149345333477,
+        "notional_traded": 131.37595,
+        "skipped": {
+          "low_edge": 27,
+          "low_liquidity": 11,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 34,
+        "long_trades": 20,
+        "short_trades": 14,
+        "wins": 4,
+        "win_rate": 0.11764705882352941,
+        "total_pnl": 4.1071513500000005,
+        "avg_pnl_per_trade": 0.12079856911764708,
+        "avg_abs_edge": 0.10255258122797554,
+        "notional_traded": 169.21682499999997,
+        "skipped": {
+          "low_edge": 37,
+          "low_liquidity": 25,
+          "wide_spread": 4
+        }
+      }
+    },
+    {
+      "fold": 52,
+      "start_index": 2600,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-22 07:45:14.795000+00:00",
+        "end": "2026-03-24 15:41:09.906000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-24 15:48:02.626000+00:00",
+        "end": "2026-03-25 00:07:07.314000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 20,
+        "long_trades": 5,
+        "short_trades": 15,
+        "wins": 4,
+        "win_rate": 0.2,
+        "total_pnl": 9.3556207,
+        "avg_pnl_per_trade": 0.46778103499999996,
+        "avg_abs_edge": 0.09067186867902322,
+        "notional_traded": 137.63965000000002,
+        "skipped": {
+          "low_edge": 19,
+          "low_liquidity": 18,
+          "wide_spread": 3
+        }
+      },
+      "test_metrics": {
+        "trades": 27,
+        "long_trades": 17,
+        "short_trades": 10,
+        "wins": 6,
+        "win_rate": 0.2222222222222222,
+        "total_pnl": 17.98910475,
+        "avg_pnl_per_trade": 0.6662631388888889,
+        "avg_abs_edge": 0.08972716726152603,
+        "notional_traded": 136.44012500000002,
+        "skipped": {
+          "low_edge": 49,
+          "low_liquidity": 21,
+          "wide_spread": 3
+        }
+      }
+    },
+    {
+      "fold": 53,
+      "start_index": 2650,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-23 13:57:37.776000+00:00",
+        "end": "2026-03-24 19:57:38.107000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-24 20:04:31.083000+00:00",
+        "end": "2026-03-25 16:56:12.056000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 22,
+        "long_trades": 12,
+        "short_trades": 10,
+        "wins": 4,
+        "win_rate": 0.18181818181818182,
+        "total_pnl": 4.143685600000002,
+        "avg_pnl_per_trade": 0.18834934545454554,
+        "avg_abs_edge": 0.09875134924003325,
+        "notional_traded": 114.53719999999998,
+        "skipped": {
+          "low_edge": 23,
+          "low_liquidity": 12,
+          "wide_spread": 3
+        }
+      },
+      "test_metrics": {
+        "trades": 18,
+        "long_trades": 9,
+        "short_trades": 9,
+        "wins": 4,
+        "win_rate": 0.2222222222222222,
+        "total_pnl": 2.996379349999999,
+        "avg_pnl_per_trade": 0.16646551944444438,
+        "avg_abs_edge": 0.08371654258443106,
+        "notional_traded": 121.47282500000001,
+        "skipped": {
+          "low_edge": 45,
+          "low_liquidity": 36,
+          "wide_spread": 1
+        }
+      }
+    },
+    {
+      "fold": 54,
+      "start_index": 2700,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-23 17:56:09.832000+00:00",
+        "end": "2026-03-25 00:07:07.314000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-25 00:13:28.189000+00:00",
+        "end": "2026-03-25 21:06:13.695000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.04,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 18,
+        "long_trades": 13,
+        "short_trades": 5,
+        "wins": 7,
+        "win_rate": 0.3888888888888889,
+        "total_pnl": 30.68558705,
+        "avg_pnl_per_trade": 1.7047548361111111,
+        "avg_abs_edge": 0.07490869123155332,
+        "notional_traded": 85.893975,
+        "skipped": {
+          "low_edge": 24,
+          "low_liquidity": 17,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 30,
+        "long_trades": 17,
+        "short_trades": 13,
+        "wins": 3,
+        "win_rate": 0.1,
+        "total_pnl": -17.616290350000003,
+        "avg_pnl_per_trade": -0.5872096783333335,
+        "avg_abs_edge": 0.07877909870093894,
+        "notional_traded": 166.557675,
+        "skipped": {
+          "low_edge": 48,
+          "low_liquidity": 22,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 55,
+      "start_index": 2750,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-23 22:07:58.686000+00:00",
+        "end": "2026-03-25 16:56:12.056000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-25 17:04:15.253000+00:00",
+        "end": "2026-03-26 03:53:59.189000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.06
+      },
+      "validation_metrics": {
+        "trades": 13,
+        "long_trades": 12,
+        "short_trades": 1,
+        "wins": 7,
+        "win_rate": 0.5384615384615384,
+        "total_pnl": 11.531177749999998,
+        "avg_pnl_per_trade": 0.8870136730769229,
+        "avg_abs_edge": 0.1202787219389679,
+        "notional_traded": 67.723625,
+        "skipped": {
+          "low_edge": 27,
+          "low_liquidity": 20,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 42,
+        "long_trades": 31,
+        "short_trades": 11,
+        "wins": 10,
+        "win_rate": 0.23809523809523808,
+        "total_pnl": -9.435896600000001,
+        "avg_pnl_per_trade": -0.2246642047619048,
+        "avg_abs_edge": 0.1076099830999269,
+        "notional_traded": 174.59830000000005,
+        "skipped": {
+          "low_edge": 50,
+          "low_liquidity": 8,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 56,
+      "start_index": 2800,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-24 04:07:25.545000+00:00",
+        "end": "2026-03-25 21:06:13.695000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-25 21:14:15.982000+00:00",
+        "end": "2026-03-26 14:02:22.289000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 19,
+        "long_trades": 18,
+        "short_trades": 1,
+        "wins": 1,
+        "win_rate": 0.05263157894736842,
+        "total_pnl": -17.091066,
+        "avg_pnl_per_trade": -0.8995297894736843,
+        "avg_abs_edge": 0.12841226191219768,
+        "notional_traded": 36.60799999999999,
+        "skipped": {
+          "low_edge": 33,
+          "low_liquidity": 8,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 28,
+        "long_trades": 24,
+        "short_trades": 4,
+        "wins": 12,
+        "win_rate": 0.42857142857142855,
+        "total_pnl": 15.439712150000007,
+        "avg_pnl_per_trade": 0.5514182910714288,
+        "avg_abs_edge": 0.13184631017282586,
+        "notional_traded": 104.331425,
+        "skipped": {
+          "low_edge": 57,
+          "low_liquidity": 13,
+          "wide_spread": 2
+        }
+      }
+    },
+    {
+      "fold": 57,
+      "start_index": 2850,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-24 06:59:10.486000+00:00",
+        "end": "2026-03-26 03:53:59.189000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-26 03:56:02.207000+00:00",
+        "end": "2026-03-29 23:24:07.751000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 16,
+        "long_trades": 11,
+        "short_trades": 5,
+        "wins": 10,
+        "win_rate": 0.625,
+        "total_pnl": 22.20614825000001,
+        "avg_pnl_per_trade": 1.3878842656250006,
+        "avg_abs_edge": 0.14456252845159615,
+        "notional_traded": 77.613375,
+        "skipped": {
+          "low_edge": 38,
+          "low_liquidity": 5,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 25,
+        "long_trades": 19,
+        "short_trades": 6,
+        "wins": 7,
+        "win_rate": 0.28,
+        "total_pnl": -4.786190854999994,
+        "avg_pnl_per_trade": -0.19144763419999974,
+        "avg_abs_edge": 0.16847324743630168,
+        "notional_traded": 74.6066775,
+        "skipped": {
+          "low_edge": 58,
+          "low_liquidity": 17,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 58,
+      "start_index": 2900,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-24 15:48:02.626000+00:00",
+        "end": "2026-03-26 14:02:22.289000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-26 14:02:22.506000+00:00",
+        "end": "2026-03-30 03:34:59.169000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 14,
+        "long_trades": 10,
+        "short_trades": 4,
+        "wins": 4,
+        "win_rate": 0.2857142857142857,
+        "total_pnl": -9.423108599999996,
+        "avg_pnl_per_trade": -0.6730791857142854,
+        "avg_abs_edge": 0.14148114722217925,
+        "notional_traded": 49.304300000000005,
+        "skipped": {
+          "low_edge": 31,
+          "low_liquidity": 14,
+          "wide_spread": 1
+        }
+      },
+      "test_metrics": {
+        "trades": 14,
+        "long_trades": 11,
+        "short_trades": 3,
+        "wins": 4,
+        "win_rate": 0.2857142857142857,
+        "total_pnl": 16.240979545000002,
+        "avg_pnl_per_trade": 1.1600699675000001,
+        "avg_abs_edge": 0.19524248485412446,
+        "notional_traded": 23.696477499999997,
+        "skipped": {
+          "low_edge": 53,
+          "low_liquidity": 33,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 59,
+      "start_index": 2950,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-24 20:04:31.083000+00:00",
+        "end": "2026-03-29 23:24:07.751000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-29 23:27:18.315000+00:00",
+        "end": "2026-03-30 14:41:58.861000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 16,
+        "long_trades": 5,
+        "short_trades": 11,
+        "wins": 4,
+        "win_rate": 0.25,
+        "total_pnl": -1.8998334049999965,
+        "avg_pnl_per_trade": -0.11873958781249978,
+        "avg_abs_edge": 0.17088256558578874,
+        "notional_traded": 79.86545249999999,
+        "skipped": {
+          "low_edge": 35,
+          "low_liquidity": 9,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 13,
+        "long_trades": 11,
+        "short_trades": 2,
+        "wins": 3,
+        "win_rate": 0.23076923076923078,
+        "total_pnl": 10.904726650000006,
+        "avg_pnl_per_trade": 0.8388251269230774,
+        "avg_abs_edge": 0.10481824845409203,
+        "notional_traded": 38.19917499999999,
+        "skipped": {
+          "low_edge": 55,
+          "low_liquidity": 32,
+          "wide_spread": 0
+        }
+      }
+    },
+    {
+      "fold": 60,
+      "start_index": 3000,
+      "train_rows": 300,
+      "test_rows": 100,
+      "train_window": {
+        "start": "2026-03-25 00:13:28.189000+00:00",
+        "end": "2026-03-30 03:34:59.169000+00:00"
+      },
+      "test_window": {
+        "start": "2026-03-30 03:40:16.015000+00:00",
+        "end": "2026-04-03 19:18:59.082000+00:00"
+      },
+      "selected_thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "validation_metrics": {
+        "trades": 9,
+        "long_trades": 5,
+        "short_trades": 4,
+        "wins": 0,
+        "win_rate": 0.0,
+        "total_pnl": -13.893475805,
+        "avg_pnl_per_trade": -1.543719533888889,
+        "avg_abs_edge": 0.1572076353875426,
+        "notional_traded": 37.386652500000004,
+        "skipped": {
+          "low_edge": 34,
+          "low_liquidity": 17,
+          "wide_spread": 0
+        }
+      },
+      "test_metrics": {
+        "trades": 9,
+        "long_trades": 1,
+        "short_trades": 8,
+        "wins": 2,
+        "win_rate": 0.2222222222222222,
+        "total_pnl": -9.926624349999999,
+        "avg_pnl_per_trade": -1.102958261111111,
+        "avg_abs_edge": 0.12274040543159802,
+        "notional_traded": 50.574675,
+        "skipped": {
+          "low_edge": 66,
+          "low_liquidity": 25,
+          "wide_spread": 0
+        }
+      }
+    }
+  ],
+  "aggregate_selected": {
+    "trades": 1743,
+    "long_trades": 689,
+    "short_trades": 1054,
+    "wins": 370,
+    "win_rate": 0.21227768215720022,
+    "total_pnl": 81.31702709000018,
+    "avg_pnl_per_trade": 0.04665348656913378,
+    "avg_abs_edge": 0.13025826950346545,
+    "notional_traded": 9944.788955,
+    "skipped": {
+      "low_edge": 3017,
+      "low_liquidity": 1264,
+      "wide_spread": 76
+    }
+  },
+  "combo_leaderboard": [
+    {
+      "thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "metrics": {
+        "trades": 1608,
+        "long_trades": 612,
+        "short_trades": 996,
+        "wins": 327,
+        "win_rate": 0.20335820895522388,
+        "total_pnl": 110.84408152000012,
+        "avg_pnl_per_trade": 0.06893288651741301,
+        "avg_abs_edge": 0.1354795395728352,
+        "notional_traded": 9313.80424,
+        "skipped": {
+          "low_edge": 3155,
+          "low_liquidity": 1264,
+          "wide_spread": 73
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "metrics": {
+        "trades": 1704,
+        "long_trades": 678,
+        "short_trades": 1026,
+        "wins": 358,
+        "win_rate": 0.21009389671361503,
+        "total_pnl": 105.88182292000016,
+        "avg_pnl_per_trade": 0.06213722002347427,
+        "avg_abs_edge": 0.133336108370768,
+        "notional_traded": 9739.108540000001,
+        "skipped": {
+          "low_edge": 3155,
+          "low_liquidity": 1154,
+          "wide_spread": 87
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "metrics": {
+        "trades": 1646,
+        "long_trades": 623,
+        "short_trades": 1023,
+        "wins": 341,
+        "win_rate": 0.20716889428918592,
+        "total_pnl": 95.16800202000009,
+        "avg_pnl_per_trade": 0.05781774120291622,
+        "avg_abs_edge": 0.13462963450138757,
+        "notional_traded": 9503.743989999999,
+        "skipped": {
+          "low_edge": 3155,
+          "low_liquidity": 1264,
+          "wide_spread": 35
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.7,
+        "max_spread": 0.03
+      },
+      "metrics": {
+        "trades": 1748,
+        "long_trades": 691,
+        "short_trades": 1057,
+        "wins": 374,
+        "win_rate": 0.2139588100686499,
+        "total_pnl": 83.3236075200002,
+        "avg_pnl_per_trade": 0.0476679676887873,
+        "avg_abs_edge": 0.132399322318634,
+        "notional_traded": 9961.841239999998,
+        "skipped": {
+          "low_edge": 3155,
+          "low_liquidity": 1154,
+          "wide_spread": 43
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "metrics": {
+        "trades": 1851,
+        "long_trades": 711,
+        "short_trades": 1140,
+        "wins": 374,
+        "win_rate": 0.20205294435440302,
+        "total_pnl": 73.84567886500012,
+        "avg_pnl_per_trade": 0.039895018295516005,
+        "avg_abs_edge": 0.12493341081157101,
+        "notional_traded": 10728.6693175,
+        "skipped": {
+          "low_edge": 2667,
+          "low_liquidity": 1494,
+          "wide_spread": 88
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.02
+      },
+      "metrics": {
+        "trades": 1387,
+        "long_trades": 537,
+        "short_trades": 850,
+        "wins": 281,
+        "win_rate": 0.20259552992069213,
+        "total_pnl": 61.33455736500013,
+        "avg_pnl_per_trade": 0.04422102189257399,
+        "avg_abs_edge": 0.1466787017672708,
+        "notional_traded": 7927.155067499999,
+        "skipped": {
+          "low_edge": 3598,
+          "low_liquidity": 1059,
+          "wide_spread": 56
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.7,
+        "max_spread": 0.02
+      },
+      "metrics": {
+        "trades": 1974,
+        "long_trades": 792,
+        "short_trades": 1182,
+        "wins": 418,
+        "win_rate": 0.21175278622087132,
+        "total_pnl": 59.92750316500013,
+        "avg_pnl_per_trade": 0.03035841092451881,
+        "avg_abs_edge": 0.12264805385088809,
+        "notional_traded": 11296.382167500004,
+        "skipped": {
+          "low_edge": 2667,
+          "low_liquidity": 1355,
+          "wide_spread": 104
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.05,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "metrics": {
+        "trades": 1899,
+        "long_trades": 727,
+        "short_trades": 1172,
+        "wins": 392,
+        "win_rate": 0.20642443391258558,
+        "total_pnl": 58.54386136500007,
+        "avg_pnl_per_trade": 0.03082878428909956,
+        "avg_abs_edge": 0.12405323139598008,
+        "notional_traded": 10968.903067499996,
+        "skipped": {
+          "low_edge": 2667,
+          "low_liquidity": 1494,
+          "wide_spread": 40
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.06,
+        "min_liq_score": 0.8,
+        "max_spread": 0.06
+      },
+      "metrics": {
+        "trades": 1670,
+        "long_trades": 628,
+        "short_trades": 1042,
+        "wins": 344,
+        "win_rate": 0.2059880239520958,
+        "total_pnl": 54.14742702000015,
+        "avg_pnl_per_trade": 0.03242360899401207,
+        "avg_abs_edge": 0.13397027454281935,
+        "notional_traded": 9671.281490000001,
+        "skipped": {
+          "low_edge": 3155,
+          "low_liquidity": 1264,
+          "wide_spread": 11
+        }
+      }
+    },
+    {
+      "thresholds": {
+        "min_edge": 0.07,
+        "min_liq_score": 0.8,
+        "max_spread": 0.03
+      },
+      "metrics": {
+        "trades": 1414,
+        "long_trades": 545,
+        "short_trades": 869,
+        "wins": 290,
+        "win_rate": 0.2050919377652051,
+        "total_pnl": 39.7210651150001,
+        "avg_pnl_per_trade": 0.028091276601838827,
+        "avg_abs_edge": 0.14603179550644793,
+        "notional_traded": 8052.213692499997,
+        "skipped": {
+          "low_edge": 3598,
+          "low_liquidity": 1059,
+          "wide_spread": 29
+        }
+      }
+    }
+  ],
+  "recommended_thresholds": {
+    "min_edge": 0.06,
+    "min_liq_score": 0.8,
+    "max_spread": 0.02
+  }
+}

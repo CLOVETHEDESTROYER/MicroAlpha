@@ -1,0 +1,47 @@
+{
+  "data_path": "C:\\Users\\analo\\Documents\\Playground\\microalpha\\research\\artifacts\\training_data_live.csv",
+  "walk_forward_path": "C:\\Users\\analo\\Documents\\Playground\\microalpha\\research\\artifacts\\runtime-backups\\walk_forward_candidate.json",
+  "artifact_path": "C:\\Users\\analo\\Documents\\Playground\\microalpha\\research\\artifacts\\runtime-backups\\model_candidate.json",
+  "backtest_path": "C:\\Users\\analo\\Documents\\Playground\\microalpha\\research\\artifacts\\runtime-backups\\backtest_candidate.json",
+  "model_version": "2026-04-03_2020",
+  "walk_forward_recommended_thresholds": {
+    "min_edge": 0.06,
+    "min_liq_score": 0.8,
+    "max_spread": 0.02
+  },
+  "recommended_env": {
+    "SIGNAL_MIN_EDGE": 0.06,
+    "SIGNAL_MIN_LIQ_SCORE": 0.8,
+    "SIGNAL_MAX_SPREAD": 0.02,
+    "SIGNAL_FEE_RATE": 0.002,
+    "SIGNAL_SLIPPAGE_BPS": 5.0,
+    "SIGNAL_USE_COST_FLOOR": true
+  },
+  "results": {
+    "tuned_model": {
+      "trades": 93,
+      "win_rate": 0.8387096774193549,
+      "total_pnl": 132.77954279999997,
+      "avg_pnl_per_trade": 1.4277370193548384
+    },
+    "baseline_native": {
+      "trades": 137,
+      "win_rate": 0.8029197080291971,
+      "total_pnl": 133.08457909999998,
+      "avg_pnl_per_trade": 0.9714202854014597
+    },
+    "baseline_tuned_thresholds": {
+      "trades": 96,
+      "win_rate": 0.8229166666666666,
+      "total_pnl": 121.62687189999997,
+      "avg_pnl_per_trade": 1.2669465822916663
+    }
+  },
+  "comparison": {
+    "tuned_vs_baseline_native": {
+      "trade_delta": -44,
+      "win_rate_delta": 0.03578996939015777,
+      "pnl_delta": -0.3050363000000118
+    }
+  }
+}

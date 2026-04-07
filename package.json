@@ -1,0 +1,36 @@
+{
+  "name": "microalpha",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.12.3",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "tsc -b",
+    "test": "npm run test --workspaces --if-present",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "paper:stack": "node scripts/run-paper-stack.cjs",
+    "paper:restart": "node scripts/restart-paper-stack.cjs",
+    "research:auto-retrain": "node scripts/auto-retrain-on-new-data.cjs --once",
+    "research:champion-switch": "node scripts/auto-retrain-on-new-data.cjs --once --bootstrap-retrain",
+    "research:auto-retrain:watch": "node scripts/auto-retrain-on-new-data.cjs --watch",
+    "research:walk-forward": "python -m research.backtester.walk_forward --data research/artifacts/training_data_live.csv --out research/artifacts/walk_forward_results.json",
+    "research:tune": "python -m research.training.tune_model --data research/artifacts/training_data_live.csv --artifact-out research/artifacts/model.json --walk-forward-out research/artifacts/walk_forward_results.json --backtest-out research/artifacts/backtest_results.json --summary-out research/artifacts/tuning_summary.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "@types/pg": "^8.18.0",
+    "@types/ws": "^8.18.1",
+    "@typescript-eslint/eslint-plugin": "^8.26.1",
+    "@typescript-eslint/parser": "^8.26.1",
+    "eslint": "^9.22.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}

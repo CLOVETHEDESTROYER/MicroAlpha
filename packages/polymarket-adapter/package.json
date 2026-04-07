@@ -1,0 +1,19 @@
+{
+  "name": "@microalpha/polymarket-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@ethersproject/wallet": "^5.8.0",
+    "@microalpha/core": "0.1.0",
+    "@polymarket/clob-client": "^5.7.0",
+    "ws": "^8.18.1"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "lint": "eslint \"src/**/*.ts\" \"test/**/*.ts\"",
+    "typecheck": "tsc -b",
+    "test": "vitest run test"
+  }
+}

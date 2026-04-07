@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/feature-lib" },
+    { "path": "./packages/polymarket-adapter" },
+    { "path": "./apps/trader-ts" },
+    { "path": "./apps/api-ts" }
+  ]
+}

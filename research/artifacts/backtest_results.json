@@ -1,0 +1,31 @@
+{
+  "artifact_version": "2026-03-11_0409",
+  "dataset": {
+    "source": "file",
+    "path": "research\\artifacts\\training_data_live.csv",
+    "rows": 563
+  },
+  "assumptions": {
+    "fee_rate": 0.002,
+    "slippage_bps": 5.0,
+    "max_spread": 0.06,
+    "trade_size": 10.0,
+    "min_edge": 0.05,
+    "min_liq_score": 0.7
+  },
+  "results": {
+    "trades": 159,
+    "long_trades": 26,
+    "short_trades": 133,
+    "win_rate": 0.2641509433962264,
+    "total_pnl": 118.02697293499996,
+    "avg_pnl_per_trade": 0.7423080058805029,
+    "avg_abs_edge": 0.08410559465883898,
+    "notional_traded": 1067.7797824999998,
+    "skipped": {
+      "low_edge": 317,
+      "low_liquidity": 87,
+      "wide_spread": 0
+    }
+  }
+}

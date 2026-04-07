@@ -1,0 +1,21 @@
+{
+  "name": "@microalpha/trader-ts",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@microalpha/core": "0.1.0",
+    "@microalpha/feature-lib": "0.1.0",
+    "@microalpha/polymarket-adapter": "0.1.0",
+    "pg": "^8.16.3",
+    "redis": "^5.8.2"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "lint": "eslint \"src/**/*.ts\" \"test/**/*.ts\"",
+    "typecheck": "tsc -b",
+    "test": "vitest run test",
+    "start": "node dist/index.js"
+  }
+}

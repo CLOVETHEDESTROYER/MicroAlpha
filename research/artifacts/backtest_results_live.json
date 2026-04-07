@@ -1,0 +1,31 @@
+{
+  "artifact_version": "2026-04-03_2020",
+  "dataset": {
+    "source": "file",
+    "path": "C:\\Users\\analo\\Documents\\Playground\\microalpha\\research\\artifacts\\training_data_live.csv",
+    "rows": 3413
+  },
+  "assumptions": {
+    "fee_rate": 0.002,
+    "slippage_bps": 5.0,
+    "max_spread": 0.02,
+    "trade_size": 10.0,
+    "min_edge": 0.06,
+    "min_liq_score": 0.8
+  },
+  "results": {
+    "trades": 93,
+    "long_trades": 50,
+    "short_trades": 43,
+    "win_rate": 0.8387096774193549,
+    "total_pnl": 132.77954279999997,
+    "avg_pnl_per_trade": 1.4277370193548384,
+    "avg_abs_edge": 0.0731132093435245,
+    "notional_traded": 645.9285999999998,
+    "skipped": {
+      "low_edge": 2929,
+      "low_liquidity": 372,
+      "wide_spread": 19
+    }
+  }
+}

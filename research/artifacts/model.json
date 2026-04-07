@@ -1,0 +1,44 @@
+{
+  "model_type": "logreg",
+  "features": [
+    "yes_mid",
+    "yes_spread",
+    "imbalance_top5",
+    "momentum_30s",
+    "rv_60s",
+    "time_to_expiry",
+    "liq_score"
+  ],
+  "coef": [
+    5.668791990496694,
+    0.6820681760588638,
+    0.0664418974308622,
+    0.33661511050718157,
+    -0.23061380097864376,
+    -4.353840593978991e-05,
+    -0.0386288888808211
+  ],
+  "intercept": -2.7021372087124953,
+  "thresholds": {
+    "min_edge": 0.06,
+    "min_liq_score": 0.8
+  },
+  "version": "2026-04-03_2020",
+  "fit_mode": "sklearn_logreg",
+  "training": {
+    "dataset": {
+      "source": "file",
+      "path": "C:\\Users\\analo\\Documents\\Playground\\microalpha\\research\\artifacts\\training_data_live.csv",
+      "rows": 3413
+    },
+    "seed": 42,
+    "train_ratio": 0.8,
+    "metrics": {
+      "train_logloss": 0.4119635725219623,
+      "valid_logloss": 0.4018508993167746,
+      "train_brier": 0.1326147543308423,
+      "valid_brier": 0.1305755745702328,
+      "valid_auc": 0.8962859986956372
+    }
+  }
+}

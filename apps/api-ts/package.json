@@ -1,0 +1,19 @@
+{
+  "name": "@microalpha/api-ts",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@microalpha/core": "0.1.0",
+    "pg": "^8.16.3",
+    "redis": "^5.11.0"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "lint": "eslint \"src/**/*.ts\" \"test/**/*.ts\"",
+    "typecheck": "tsc -b",
+    "test": "vitest run test",
+    "start": "node dist/index.js"
+  }
+}
